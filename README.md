@@ -1,5 +1,8 @@
-
 # EXP-3
+|Name:Karthikeyan R|   |Date:04.12.2026|
+
+|Reg.No:26018965|   |Batch/Section:26ODJ084|
+
 EXPT NO: 3				STAIR CASE WIRING                     
 
  
